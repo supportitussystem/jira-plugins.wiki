@@ -9,6 +9,7 @@ Click Jira Settings and Find new app Quick Worklog Report.
 
 Click Get it now to download Quick Worklog Report plugin and install.
 ![](https://github.com/supportitussystem/jira-plugins/blob/main/install.png)
-# Worklog Report - User Guide
+
+# User Guide
 Click on the Worklog Report menu. Enter projects, groups, users and time range to query worklog.
 ![](https://github.com/supportitussystem/jira-plugins/blob/main/user-time-detail.png)
