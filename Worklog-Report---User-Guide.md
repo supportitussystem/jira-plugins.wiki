@@ -2,7 +2,7 @@
 ​You can select multiple projects, groups, users and time ranges to query the worklog.
 ![](https://github.com/supportitussystem/jira-plugins/blob/main/query.png)
 
-# Installation Guide
+# Installation
 Log in as a user with the JIRA Administrators global permission.
 
 Click Jira Settings and Find new app Quick Worklog Report.
